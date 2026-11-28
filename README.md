@@ -15,9 +15,7 @@ I build practical software across web, mobile and Windows desktop — from fleet
 
 ### Featured projects
 
-#### 01 — [Wesco Driver & Admin](https://github.com/valenticus/wesco-driver-showcase)
-
-<a href="https://github.com/valenticus/wesco-driver-showcase"><img src="assets/showcase-wesco.svg" alt="Wesco Driver & Admin — web and mobile fleet operations" width="100%" /></a>
+<a href="https://github.com/valenticus/wesco-driver-showcase"><img src="assets/project-wesco-compact.svg" alt="01 — Wesco Driver and Admin: web and mobile fleet operations" width="100%" /></a>
 
 A production **driver PWA and fleet-management CRM** for fuel tracking, operational analytics and reporting. An iOS companion app is in testing.
 
@@ -25,28 +23,25 @@ A production **driver PWA and fleet-management CRM** for fuel tracking, operatio
 
 ---
 
-#### 02 — [Agent Usage Monitor](https://github.com/valenticus/agent-usage-monitor)
+<a href="https://github.com/valenticus/agent-usage-monitor"><img src="assets/project-aum-compact.svg" alt="02 — Agent Usage Monitor: Windows utility for Codex and Claude Code" width="100%" /></a>
 
-<a href="https://github.com/valenticus/agent-usage-monitor"><img src="assets/showcase-aum.svg" alt="Agent Usage Monitor — Windows desktop monitoring for Codex and Claude Code" width="100%" /></a>
+An open-source **Windows tray application** for Codex and Claude Code usage limits, reset countdowns and alerts. Built with Rust and Slint under the MIT license.
 
-An open-source **Windows tray application** for Codex and Claude Code usage limits, reset countdowns and alerts. Built with Rust and Slint, distributed under the MIT license.
-
-[Get it on Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Release v0.2.0](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.2.0) · [Source code](https://github.com/valenticus/agent-usage-monitor)
-
-<a href="https://get.microsoft.com/installer/download/9N20DHG8SSS1?referrer=appbadge"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download Agent Usage Monitor from Microsoft Store" width="160" /></a>
+[Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Release v0.2.0](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.2.0) · [Source code & license](https://github.com/valenticus/agent-usage-monitor)
 
 ---
 
-### More development work
+<a href="https://github.com/valenticus/nook"><img src="assets/project-nook-compact.svg" alt="03 — Nook: open-source Windows developer utility" width="100%" /></a>
 
-#### [Nook](https://github.com/valenticus/nook)
-**Windows utility · Open source**  
-Desktop tooling and integrations for AI-assisted development. Built with Rust.  
+Open-source desktop tooling and integrations for AI-assisted development.
+
 [View on GitHub](https://github.com/valenticus/nook)
 
-#### Agent Kit
-**Multi-agent workflows · Private project**  
-Reusable agent policies, shared configuration, repository synchronization and safer handoffs across Windows and macOS.
+---
+
+<img src="assets/project-agent-kit-compact.svg" alt="04 — Agent Kit: private multi-agent workflow tooling" width="100%" />
+
+Reusable agent policies, shared configuration, repository synchronization and safer Git handoffs across Windows and macOS. *Private source.*
 
 ---
 
