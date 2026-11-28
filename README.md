@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/valentyn-fetisov"><img src="assets/ui/contact-linkedin.svg" width="172" height="52" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="mailto:fetisov.valentine@gmail.com"><img src="assets/ui/contact-email.svg" width="148" height="52" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/valentyn-fetisov"><img src="assets/ui/contact-linkedin.svg" width="113" height="34" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:fetisov.valentine@gmail.com"><img src="assets/ui/contact-email.svg" width="97" height="34" alt="Email" /></a>
 </p>
 
 ---
@@ -52,7 +52,7 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 ### Tech Stack & Tools
 
-<img src="assets/tech-stack-panel.svg" alt="Selected frontend, backend, desktop and AI development technologies" width="100%" />
+<img src="assets/tech-stack-panel-v2.svg" alt="Selected frontend, backend, desktop and AI development technologies" width="100%" />
 
 <details>
 <summary>Full toolkit, testing &amp; code quality</summary>
