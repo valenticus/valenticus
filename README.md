@@ -14,24 +14,24 @@ I build web apps, PWAs, desktop utilities, and AI-assisted development tools. My
 
 ### Selected work
 
-#### 🚚 [Wesco Driver & Admin](https://github.com/valenticus/wesco-driver-showcase)
+#### [Wesco Driver & Admin](https://github.com/valenticus/wesco-driver-showcase)
 **Fleet management · PWA · Web CRM · Automation**
 
 Production driver PWA and admin CRM for fuel tracking, fleet operations, analytics, and reporting. An iOS app is in testing.
 
 [Explore the public showcase](https://github.com/valenticus/wesco-driver-showcase) · Demo data; source code private.
 
-#### 🖥️ [Nook](https://github.com/valenticus/nook)
+#### [Nook](https://github.com/valenticus/nook)
 **Windows utility · Rust · AI coding-assistant integrations**
 
 Open-source desktop tooling for AI-assisted development. [View on GitHub](https://github.com/valenticus/nook).
 
-#### 🤖 Agent Kit
+#### Agent Kit
 **Multi-agent workflows · Git · Windows & macOS**
 
 Private tooling for agent handoffs, shared configurations, repository synchronization, and safer Git workflows.
 
-#### 📊 [Agent Usage Monitor (AUM)](https://github.com/valenticus/agent-usage-monitor)
+#### [Agent Usage Monitor (AUM)](https://github.com/valenticus/agent-usage-monitor)
 **Windows 10+ (x64) · Rust · Slint · Codex & Claude Code**
 
 Open-source Windows tray app that tracks **5-hour and weekly usage limits**, remaining quota and reset countdowns for AI coding assistants. Features automatic and manual refresh, configurable Windows alerts, three themes (Graphite, Bluish Dark and Light), and four interface languages (UA, EN, PL, RU). Claude Code monitoring is opt-in.
@@ -42,19 +42,30 @@ Open-source Windows tray app that tracks **5-hour and weekly usage limits**, rem
   <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download Agent Usage Monitor from Microsoft Store" width="200">
 </a>
 
-### Technologies
+### Tech stack & tools
 
-**Web & applications**
+A selection of technologies used across my web, mobile, desktop and automation projects.
 
-![React](assets/ui/react.svg) ![Next.js](assets/ui/nextjs.svg) ![TypeScript](assets/ui/typescript.svg) ![Vite](assets/ui/vite.svg) ![PWA](assets/ui/pwa.svg)
+**Frontend development**  
+React · Next.js · TypeScript · JavaScript · HTML · CSS · Vite
 
-**Backend & infrastructure**
+**Mobile & PWA**  
+Progressive Web Apps · Capacitor · Swift · iOS integrations
 
-![Supabase](assets/ui/supabase.svg) ![PostgreSQL](assets/ui/postgresql.svg) ![Cloudflare](assets/ui/cloudflare.svg) ![Vercel](assets/ui/vercel.svg)
+**Backend & databases**  
+Supabase · PostgreSQL · Authentication · Row Level Security (RLS) · SQL
 
-**Desktop & developer tooling**
+**Cloud & deployment**  
+Cloudflare Workers · Wrangler · Vercel · GitHub Actions · CI/CD
 
-![Rust](assets/ui/rust.svg) ![PowerShell](assets/ui/powershell.svg) ![Git](assets/ui/git.svg) ![GitHub Actions](assets/ui/github-actions.svg) ![AI coding agents](assets/ui/ai-agents.svg) ![Automation](assets/ui/automation.svg)
+**Desktop & systems**  
+Rust · Slint · Windows API · .NET / WPF
+
+**AI-assisted development & automation**  
+Claude Code · OpenAI Codex · GitHub Copilot · Cline · Kilo · PowerShell · Bash · Node.js · Git
+
+**Testing & code quality**  
+Cargo test · Clippy · ESLint · Oxlint · Node.js test runner
 
 ### Certification
 
