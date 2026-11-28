@@ -45,7 +45,7 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 ---
 
-<img src="assets/tech-stack-complete.svg" alt="Tech Stack and Tools: complete technology list across six categories" width="100%" />
+<img src="assets/tech-stack-grid.svg" alt="Tech Stack and Tools: complete technology list across six categories" width="100%" />
 
 ---
 
