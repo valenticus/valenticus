@@ -12,60 +12,77 @@
 
 I build web apps, PWAs, desktop utilities, and AI-assisted development tools. My background in transportation and logistics helps me turn real operational needs into practical software.
 
-### Selected work
+### Featured projects
 
-#### [Wesco Driver & Admin](https://github.com/valenticus/wesco-driver-showcase)
-**Fleet management · PWA · Web CRM · Automation**
+Applications and developer tools built around practical workflows.
 
-Production driver PWA and admin CRM for fuel tracking, fleet operations, analytics, and reporting. An iOS app is in testing.
+<table>
+<tr>
+<td width="76" valign="top">
+<a href="https://github.com/valenticus/wesco-driver-showcase"><img src="https://raw.githubusercontent.com/valenticus/wesco-driver-showcase/main/assets/icon-driver.png" width="64" alt="Wesco Driver icon"></a>
+</td>
+<td valign="top">
+<strong><a href="https://github.com/valenticus/wesco-driver-showcase">Wesco Driver &amp; Admin</a></strong><br>
+<sub>WEB · MOBILE · FLEET OPERATIONS</sub>
+<p>Driver PWA and fleet-management CRM for fuel tracking, operational analytics and reporting. A companion iOS app is in testing.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>Capacitor</code></p>
+<a href="https://github.com/valenticus/wesco-driver-showcase">Explore showcase</a> · <sub>Demo data; production source is private</sub>
+</td>
+</tr>
+</table>
 
-[Explore the public showcase](https://github.com/valenticus/wesco-driver-showcase) · Demo data; source code private.
+<table>
+<tr>
+<td width="76" valign="top">
+<a href="https://github.com/valenticus/agent-usage-monitor"><img src="https://raw.githubusercontent.com/valenticus/agent-usage-monitor/main/assets/icon.png" width="64" alt="Agent Usage Monitor icon"></a>
+</td>
+<td valign="top">
+<strong><a href="https://github.com/valenticus/agent-usage-monitor">Agent Usage Monitor</a></strong><br>
+<sub>WINDOWS DESKTOP · OPEN SOURCE · MIT</sub>
+<p>Native Windows tray app for Codex and Claude Code usage limits, reset countdowns and configurable alerts. Available on Microsoft Store.</p>
+<p><code>Rust</code> <code>Slint</code> <code>Windows API</code></p>
+<a href="https://apps.microsoft.com/detail/9N20DHG8SSS1">Microsoft Store</a> · <a href="https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.2.0">Release v0.2.0</a> · <a href="https://github.com/valenticus/agent-usage-monitor">Source code</a>
+<br><br>
+<a href="https://get.microsoft.com/installer/download/9N20DHG8SSS1?referrer=appbadge"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download Agent Usage Monitor from Microsoft Store" width="160"></a>
+</td>
+</tr>
+</table>
 
-#### [Nook](https://github.com/valenticus/nook)
-**Windows utility · Rust · AI coding-assistant integrations**
+<table>
+<tr>
+<td valign="top">
+<strong><a href="https://github.com/valenticus/nook">Nook</a></strong><br>
+<sub>OPEN SOURCE · WINDOWS UTILITY</sub>
+<p>Desktop tooling and integrations for AI-assisted development.</p>
+<code>Rust</code> <code>Windows</code> · <a href="https://github.com/valenticus/nook">Repository</a>
+</td>
+</tr>
+</table>
 
-Open-source desktop tooling for AI-assisted development. [View on GitHub](https://github.com/valenticus/nook).
-
-#### Agent Kit
-**Multi-agent workflows · Git · Windows & macOS**
-
-Private tooling for agent handoffs, shared configurations, repository synchronization, and safer Git workflows.
-
-#### [Agent Usage Monitor (AUM)](https://github.com/valenticus/agent-usage-monitor)
-**Windows 10+ (x64) · Rust · Slint · Codex & Claude Code**
-
-Open-source Windows tray app that tracks **5-hour and weekly usage limits**, remaining quota and reset countdowns for AI coding assistants. Features automatic and manual refresh, configurable Windows alerts, three themes (Graphite, Bluish Dark and Light), and four interface languages (UA, EN, PL, RU). Claude Code monitoring is opt-in.
-
-**[Available on Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1)** · **[GitHub release v0.2.0](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.2.0)** · [Source code](https://github.com/valenticus/agent-usage-monitor) · [MIT License](https://github.com/valenticus/agent-usage-monitor/blob/main/LICENSE)
-
-<a href="https://get.microsoft.com/installer/download/9N20DHG8SSS1?referrer=appbadge">
-  <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download Agent Usage Monitor from Microsoft Store" width="200">
-</a>
+<table>
+<tr>
+<td valign="top">
+<strong>Agent Kit</strong><br>
+<sub>PRIVATE PROJECT · DEVELOPER WORKFLOW</sub>
+<p>Reusable multi-agent workflows, shared configuration, repository synchronization and safer Git handoffs across Windows and macOS.</p>
+<code>Git</code> <code>PowerShell</code> <code>Bash</code> · <sub>Private source</sub>
+</td>
+</tr>
+</table>
 
 ### Tech stack & tools
 
 A selection of technologies used across my web, mobile, desktop and automation projects.
 
-**Frontend development**  
-React · Next.js · TypeScript · JavaScript · HTML · CSS · Vite
-
-**Mobile & PWA**  
-Progressive Web Apps · Capacitor · Swift · iOS integrations
-
-**Backend & databases**  
-Supabase · PostgreSQL · Authentication · Row Level Security (RLS) · SQL
-
-**Cloud & deployment**  
-Cloudflare Workers · Wrangler · Vercel · GitHub Actions · CI/CD
-
-**Desktop & systems**  
-Rust · Slint · Windows API · .NET / WPF
-
-**AI-assisted development & automation**  
-Claude Code · OpenAI Codex · GitHub Copilot · Cline · Kilo · PowerShell · Bash · Node.js · Git
-
-**Testing & code quality**  
-Cargo test · Clippy · ESLint · Oxlint · Node.js test runner
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | React · Next.js · TypeScript · JavaScript · HTML · CSS · Vite |
+| **Mobile & PWA** | Progressive Web Apps · Capacitor · Swift · iOS integrations |
+| **Backend & data** | Supabase · PostgreSQL · SQL · Authentication · Row Level Security |
+| **Cloud & DevOps** | Cloudflare Workers · Wrangler · Vercel · GitHub Actions · CI/CD |
+| **Desktop & systems** | Rust · Slint · Windows API · .NET / WPF |
+| **AI & automation** | Claude Code · OpenAI Codex · GitHub Copilot · Cline · Kilo · PowerShell · Bash · Node.js · Git |
+| **Testing & quality** | Cargo test · Clippy · ESLint · Oxlint · Node.js test runner |
 
 ### Certification
 
