@@ -1,87 +1,67 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Valentyn Fetisov — Building practical software, end to end. Web Applications · Desktop Tools · AI Automation" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Valentyn Fetisov — Building practical software, end to end." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/valentyn-fetisov">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:fetisov.valentine@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/valentyn-fetisov"><img src="assets/ui/contact-linkedin.svg" width="172" height="52" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:fetisov.valentine@gmail.com"><img src="assets/ui/contact-email.svg" width="148" height="52" alt="Email" /></a>
 </p>
 
 ---
 
 ### About
 
-I build web applications, mobile-first tools and native Windows software — from fleet-management systems to AI developer utilities. My background in transportation and logistics helps me turn everyday operational problems into practical products.
+I build practical software across web, mobile and Windows desktop — from fleet-management products to developer tools for AI-assisted workflows. My background in transportation and logistics helps me translate real operational needs into useful applications.
 
-### Selected projects
+### Featured projects
 
-#### [Wesco Driver & Admin](https://github.com/valenticus/wesco-driver-showcase)
+#### 01 — [Wesco Driver & Admin](https://github.com/valenticus/wesco-driver-showcase)
 
-*Web & mobile · Fleet operations*
+<a href="https://github.com/valenticus/wesco-driver-showcase"><img src="assets/showcase-wesco.svg" alt="Wesco Driver & Admin — web and mobile fleet operations" width="100%" /></a>
 
-A production driver PWA and fleet-management CRM for fuel tracking, operational analytics and reporting. A companion iOS application is in testing.
+A production **driver PWA and fleet-management CRM** for fuel tracking, operational analytics and reporting. An iOS companion app is in testing.
 
-**Stack:** React · TypeScript · Supabase · Capacitor
-
-[Project showcase](https://github.com/valenticus/wesco-driver-showcase) · Source code private; showcase uses demo data
+[Explore project & screenshots](https://github.com/valenticus/wesco-driver-showcase) · *Showcase uses demo data; production source is private*
 
 ---
 
-#### [Agent Usage Monitor](https://github.com/valenticus/agent-usage-monitor)
+#### 02 — [Agent Usage Monitor](https://github.com/valenticus/agent-usage-monitor)
 
-*Windows desktop · Open source · MIT*
+<a href="https://github.com/valenticus/agent-usage-monitor"><img src="assets/showcase-aum.svg" alt="Agent Usage Monitor — Windows desktop monitoring for Codex and Claude Code" width="100%" /></a>
 
-A native Windows tray app that tracks Codex and Claude Code usage quotas, reset countdowns and configurable alerts. Available through Microsoft Store.
+An open-source **Windows tray application** for Codex and Claude Code usage limits, reset countdowns and alerts. Built with Rust and Slint, distributed under the MIT license.
 
-**Stack:** Rust · Slint · Windows API
+[Get it on Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Release v0.2.0](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.2.0) · [Source code](https://github.com/valenticus/agent-usage-monitor)
 
-[Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Release v0.2.0](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.2.0) · [Source & MIT license](https://github.com/valenticus/agent-usage-monitor)
-
-<a href="https://get.microsoft.com/installer/download/9N20DHG8SSS1?referrer=appbadge">
-  <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get Agent Usage Monitor from Microsoft Store" width="160" />
-</a>
+<a href="https://get.microsoft.com/installer/download/9N20DHG8SSS1?referrer=appbadge"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download Agent Usage Monitor from Microsoft Store" width="160" /></a>
 
 ---
+
+### More development work
 
 #### [Nook](https://github.com/valenticus/nook)
-
-*Windows utility · Open source*
-
-Desktop tooling and integrations for AI-assisted development.
-
-**Stack:** Rust · Windows
-
-[View repository](https://github.com/valenticus/nook)
-
----
+**Windows utility · Open source**  
+Desktop tooling and integrations for AI-assisted development. Built with Rust.  
+[View on GitHub](https://github.com/valenticus/nook)
 
 #### Agent Kit
-
-*Developer tooling · Private project*
-
-Reusable multi-agent workflows, shared configuration, repository synchronization and safer Git handoffs across Windows and macOS.
-
-**Stack:** Git · PowerShell · Bash
+**Multi-agent workflows · Private project**  
+Reusable agent policies, shared configuration, repository synchronization and safer handoffs across Windows and macOS.
 
 ---
 
-### Tech stack
+### Tech Stack & Tools
 
-**Frontend & mobile**  
-React · Next.js · TypeScript · JavaScript · HTML · CSS · Vite · PWA · Capacitor · Swift
-
-**Backend & cloud**  
-Supabase · PostgreSQL · SQL · Authentication & RLS · Cloudflare Workers · Vercel
-
-**Desktop & systems**  
-Rust · Slint · Windows API · .NET / WPF · PowerShell
-
-**Development workflow**  
-Git · GitHub Actions · CI/CD · Node.js · Bash · Claude Code · Codex · GitHub Copilot · Cline · Kilo
+<img src="assets/tech-stack-panel.svg" alt="Selected frontend, backend, desktop and AI development technologies" width="100%" />
 
 <details>
-<summary>Testing & code quality</summary>
+<summary>Full toolkit, testing &amp; code quality</summary>
 
-Cargo test · Clippy · ESLint · Oxlint · Node.js test runner
+- **Frontend & mobile:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Vite, PWA, Capacitor, Swift
+- **Backend & cloud:** Supabase, PostgreSQL, SQL, Authentication, Row Level Security, Cloudflare Workers, Wrangler, Vercel
+- **Desktop & systems:** Rust, Slint, Windows API, .NET / WPF, PowerShell
+- **Development workflow:** Git, GitHub Actions, CI/CD, Node.js, Bash, Claude Code, Codex, GitHub Copilot, Cline, Kilo
+- **Quality:** Cargo test, Clippy, ESLint, Oxlint, Node.js test runner
 
 </details>
 
@@ -89,7 +69,10 @@ Cargo test · Clippy · ESLint · Oxlint · Node.js test runner
 
 ### Certification
 
-<a href="https://www.credly.com/go/jckpem8a4aUfrv677g17BA"><img src="https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" alt="Verified Google AI Professional Certificate badge" width="84" /></a>
-
-**[Google AI Professional Certificate](https://www.credly.com/go/jckpem8a4aUfrv677g17BA)**  
-Google / Coursera · Verified credential
+<p align="center">
+  <a href="https://www.credly.com/go/jckpem8a4aUfrv677g17BA"><img src="https://images.credly.com/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" alt="Google AI Professional Certificate — verified badge" width="106" /></a>
+</p>
+<p align="center">
+  <strong><a href="https://www.credly.com/go/jckpem8a4aUfrv677g17BA">Google AI Professional Certificate</a></strong><br />
+  Google / Coursera · Verified credential
+</p>
