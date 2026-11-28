@@ -45,20 +45,7 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 ---
 
-### Tech Stack & Tools
-
-<img src="assets/tech-stack-panel-v2.svg" alt="Selected frontend, backend, desktop and AI development technologies" width="100%" />
-
-<details>
-<summary>Full toolkit, testing &amp; code quality</summary>
-
-- **Frontend & mobile:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Vite, PWA, Capacitor, Swift
-- **Backend & cloud:** Supabase, PostgreSQL, SQL, Authentication, Row Level Security, Cloudflare Workers, Wrangler, Vercel
-- **Desktop & systems:** Rust, Slint, Windows API, .NET / WPF, PowerShell
-- **Development workflow:** Git, GitHub Actions, CI/CD, Node.js, Bash, Claude Code, Codex, GitHub Copilot, Cline, Kilo
-- **Quality:** Cargo test, Clippy, ESLint, Oxlint, Node.js test runner
-
-</details>
+<img src="assets/tech-stack-complete.svg" alt="Tech Stack and Tools: complete technology list across six categories" width="100%" />
 
 ---
 
