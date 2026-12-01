@@ -31,7 +31,7 @@ It offers **three themes** (Graphite, Bluish Dark, Light), **four languages** (U
 
 Agent Usage Monitor is available for Windows, with a native macOS version currently in testing and coming soon.
 
-**Latest published release: v0.2.0** · **v0.3.0 in preparation** (not yet released) · MIT licensed
+**Latest release: v0.3.0** · Available on Microsoft Store and GitHub · MIT licensed
 
 [Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Latest GitHub release](https://github.com/valenticus/agent-usage-monitor/releases/latest) · [Source code & MIT license](https://github.com/valenticus/agent-usage-monitor)
 
