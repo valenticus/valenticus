@@ -29,6 +29,8 @@ A production **driver PWA and fleet-management CRM** for fuel tracking, operatio
 
 It offers **three themes** (Graphite, Bluish Dark, Light), **four languages** (UA, EN, PL, RU) and optional launch at sign-in. Codex data comes from the local app-server; Claude Code monitoring uses optional local CLI refresh and an independently configured status-line bridge. Settings stay local, and no provider credentials are stored.
 
+Agent Usage Monitor is available for Windows, with a native macOS version currently in testing and coming soon.
+
 **Latest published release: v0.2.0** · **v0.3.0 in preparation** (not yet released) · MIT licensed
 
 [Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Latest GitHub release](https://github.com/valenticus/agent-usage-monitor/releases/latest) · [Source code & MIT license](https://github.com/valenticus/agent-usage-monitor)
