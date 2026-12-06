@@ -25,13 +25,13 @@ A production **driver PWA and fleet-management CRM** for fuel tracking, operatio
 
 <a href="https://github.com/valenticus/agent-usage-monitor"><img src="assets/project-aum-compact.svg" alt="02 — Agent Usage Monitor: Windows utility for Codex and Claude Code" width="100%" /></a>
 
-**Agent Usage Monitor (AUM)** is an independent, open-source Windows 10+ (x64) tray app built with **Rust and Slint**. It tracks Codex and Claude Code 5-hour and weekly usage limits, remaining quota and reset countdowns, with configurable Windows alerts and manual or automatic refresh.
+**Agent Usage Monitor (AUM)** is an open-source desktop app built with **Rust and Slint** for tracking **Codex and Claude Code usage**. It shows 5-hour and weekly limits, remaining quota, reset countdowns and configurable notifications in a compact native interface.
 
-It offers **three themes** (Graphite, Bluish Dark, Light), **four languages** (UA, EN, PL, RU) and optional launch at sign-in. Codex data comes from the local app-server; Claude Code monitoring uses optional local CLI refresh and an independently configured status-line bridge. Settings stay local, and no provider credentials are stored.
+Designed for everyday AI-assisted development, AUM includes **three themes**, **four interface languages** (UA, EN, PL, RU), automatic refresh and optional startup at sign-in. Monitoring runs locally, without storing provider credentials.
 
-Agent Usage Monitor is available for Windows, with a native macOS version currently in testing and coming soon.
+**Windows is released; a native macOS version is in testing.**
 
-**Latest release: v0.3.0** · Available on Microsoft Store and GitHub · MIT licensed
+**Latest release: v0.3.0** · Microsoft Store & GitHub · MIT licensed
 
 [Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Latest GitHub release](https://github.com/valenticus/agent-usage-monitor/releases/latest) · [Source code & MIT license](https://github.com/valenticus/agent-usage-monitor)
 
