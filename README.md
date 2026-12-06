@@ -23,17 +23,15 @@ A production **driver PWA and fleet-management CRM** for fuel tracking, operatio
 
 ---
 
-<a href="https://github.com/valenticus/agent-usage-monitor"><img src="assets/project-aum-compact.svg" alt="02 — Agent Usage Monitor: Windows utility for Codex and Claude Code" width="100%" /></a>
+<a href="https://github.com/valenticus/agent-usage-monitor"><img src="assets/project-aum-compact.svg" alt="02 — Agent Usage Monitor: Windows and macOS app for Codex and Claude Code" width="100%" /></a>
 
-**Agent Usage Monitor (AUM)** is an open-source desktop app built with **Rust and Slint** for tracking **Codex and Claude Code usage**. It shows 5-hour and weekly limits, remaining quota, reset countdowns and configurable notifications in a compact native interface.
+**Agent Usage Monitor (AUM)** is an open-source **Windows and macOS** app built with **Rust and Slint**. It keeps **Codex and Claude Code** 5-hour and weekly usage limits, remaining quota and reset countdowns visible from the Windows tray or macOS menu bar, with configurable alerts.
 
-Designed for everyday AI-assisted development, AUM includes **three themes**, **four interface languages** (UA, EN, PL, RU), automatic refresh and optional startup at sign-in. Monitoring runs locally, without storing provider credentials.
+Local-first, with **three Windows themes**, **light/dark macOS appearance**, and **four interface languages** (UA, EN, PL, RU). Available for **Windows 10+ (x64)** and **macOS 14+ (Intel and Apple Silicon)**.
 
-**Windows is released; a native macOS version is in testing.**
+**Latest GitHub release: v0.4.1** · Windows & macOS · MIT licensed
 
-**Latest release: v0.3.0** · Microsoft Store & GitHub · MIT licensed
-
-[Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Latest GitHub release](https://github.com/valenticus/agent-usage-monitor/releases/latest) · [Source code & MIT license](https://github.com/valenticus/agent-usage-monitor)
+[Download v0.4.1 (Windows / macOS)](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.4.1) · [macOS Homebrew](https://github.com/valenticus/homebrew-tap) · [Microsoft Store (Windows)](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Source code](https://github.com/valenticus/agent-usage-monitor)
 
 ---
 
