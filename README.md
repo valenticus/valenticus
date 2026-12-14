@@ -61,19 +61,19 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 **Web & Backend**
 
-<img src="assets/stack-web-mono.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, PostgreSQL, Cloudflare, Vercel" />
+<img src="assets/stack-web-v2.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, PostgreSQL, Cloudflare, Vercel" />
 
 **Desktop & Mobile**
 
-<img src="assets/stack-desktop-mono.svg" alt="Rust, Slint, C#, .NET, Tauri, Swift, Capacitor, Windows, macOS" />
+<img src="assets/stack-desktop-v2.svg" alt="Rust, Slint, C#, .NET, Tauri, Swift, Capacitor, Windows, macOS" />
 
 **AI & Automation**
 
-<img src="assets/stack-ai-mono.svg" alt="Claude Code (Anthropic), GitHub Copilot, Git, Bash, PowerShell and VS Code" />
+<img src="assets/stack-ai-v2.svg" alt="Claude Code (Anthropic), GitHub Copilot, Git, Bash, PowerShell and VS Code" />
 
 **Tooling & Delivery**
 
-<img src="assets/stack-delivery-mono.svg" alt="GitHub Actions, ESLint, Homebrew, GitHub and npm" />
+<img src="assets/stack-delivery-v2.svg" alt="GitHub Actions, ESLint, Homebrew, GitHub and npm" />
 
 <sub>Also working with OpenAI Codex, WinGet, Oxlint, PWA, HTML/CSS, CI/CD, Cargo/Clippy, Cline, Kilo, Windows API and Google Drive API integrations.</sub>
 
