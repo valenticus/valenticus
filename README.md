@@ -11,7 +11,7 @@
 
 ### About
 
-I build practical software across web, mobile and Windows desktop — from fleet-management products to developer tools for AI-assisted workflows. My background in transportation and logistics helps me translate real operational needs into useful applications.
+I build practical software across web, mobile and desktop — from fleet-management products to developer tools for AI-assisted workflows. My background in transportation and logistics helps me translate real operational needs into useful applications.
 
 ### Featured projects
 
@@ -37,15 +37,23 @@ Local-first, with **three Windows themes**, **light/dark macOS appearance**, and
 
 <a href="https://github.com/valenticus/nook"><img src="assets/project-nook-compact.svg" alt="03 — Nook: open-source Windows developer utility" width="100%" /></a>
 
-Open-source desktop tooling and integrations for AI-assisted development.
+**Nook Personal Edition** is my Windows fork of the open-source Nook project, built with **Rust, Tauri and TypeScript**. It brings Codex and Claude Code sessions, usage limits, requests and notifications into a compact desktop island.
 
-[View on GitHub](https://github.com/valenticus/nook)
+[Explore my fork](https://github.com/valenticus/nook) · [Original Nook by Zubair Bin Shaukat](https://github.com/zubairbinshaukat/nook)
 
 ---
 
 <img src="assets/project-agent-kit-compact.svg" alt="04 — Agent Kit: private multi-agent workflow tooling" width="100%" />
 
 Reusable agent policies, shared configuration, repository synchronization and safer Git handoffs across Windows and macOS. *Private source.*
+
+---
+
+<a href="https://github.com/valenticus/UaSwitch"><img src="assets/project-uaswitch-compact.svg" alt="05 — UaSwitch: Ukrainian and English keyboard layout utility for Windows" width="100%" /></a>
+
+**UaSwitch** is an open-source, lightweight **Windows keyboard utility** built with **C# and .NET**. It automatically corrects Ukrainian/English layout mistakes, supports customizable text replacement and runs locally without an account.
+
+[Explore UaSwitch & screenshots](https://github.com/valenticus/UaSwitch) · [Latest release](https://github.com/valenticus/UaSwitch/releases/latest)
 
 ---
 
