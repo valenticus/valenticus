@@ -49,7 +49,31 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 ---
 
-<img src="assets/tech-stack-grid.svg" alt="Tech Stack and Tools: complete technology list across six categories" width="100%" />
+### Tech Stack & Tools
+
+**Web & Frontend**
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css,vite&theme=dark" height="46" alt="TypeScript, JavaScript, React, Next.js, HTML, CSS, Vite" />
+
+**Backend & Cloud**
+
+<img src="https://skillicons.dev/icons?i=supabase,postgres,nodejs,cloudflare,vercel&theme=dark" height="46" alt="Supabase, PostgreSQL, Node.js, Cloudflare, Vercel" />
+
+**Desktop & Mobile**
+
+<img src="https://skillicons.dev/icons?i=rust,windows,apple,swift,powershell&theme=dark" height="46" alt="Rust, Windows, macOS, Swift, PowerShell" />
+
+Slint · Progressive Web Apps · Capacitor · Windows API
+
+**Development & Automation**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,bash&theme=dark" height="46" alt="Git, GitHub, GitHub Actions, VS Code, Bash" />
+
+Claude Code · OpenAI Codex · GitHub Copilot · Cline · Kilo
+
+**Testing & Quality**
+
+Cargo test · Clippy · ESLint · Oxlint · Node.js test runner · CI/CD
 
 ---
 
