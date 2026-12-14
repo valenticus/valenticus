@@ -69,13 +69,13 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 **AI & Automation**
 
-<img src="assets/stack-ai.svg" alt="Claude Code, Codex, GitHub Copilot, Git, Bash, PowerShell, VS Code" />
+<img src="assets/stack-ai.svg" alt="Claude Code (Anthropic), GitHub Copilot, Git, Bash, PowerShell and VS Code" />
 
 **Tooling & Delivery**
 
-<img src="assets/stack-delivery.svg" alt="GitHub Actions, ESLint, Homebrew, WinGet, GitHub, npm, Oxlint" />
+<img src="assets/stack-delivery.svg" alt="GitHub Actions, ESLint, Homebrew, GitHub and npm" />
 
-<sub>Also working with PWA, HTML/CSS, CI/CD, Cargo/Clippy, Cline, Kilo, Windows API and Google Drive API integrations.</sub>
+<sub>Also working with OpenAI Codex, WinGet, Oxlint, PWA, HTML/CSS, CI/CD, Cargo/Clippy, Cline, Kilo, Windows API and Google Drive API integrations.</sub>
 
 ---
 
