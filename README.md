@@ -51,29 +51,15 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 ### Tech Stack & Tools
 
-**Web & Frontend**
+<img src="assets/stack-web.svg" alt="Web and Backend — TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, PostgreSQL, Cloudflare and Vercel" width="100%" />
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css,vite&theme=dark" height="46" alt="TypeScript, JavaScript, React, Next.js, HTML, CSS, Vite" />
+<img src="assets/stack-desktop.svg" alt="Desktop and Mobile — Rust, Slint, C sharp, .NET, Tauri, Swift, Capacitor, Windows and macOS" width="100%" />
 
-**Backend & Cloud**
+<img src="assets/stack-ai.svg" alt="AI and Automation — Claude Code, Codex, GitHub Copilot, Git, Bash, PowerShell and VS Code" width="100%" />
 
-<img src="https://skillicons.dev/icons?i=supabase,postgres,nodejs,cloudflare,vercel&theme=dark" height="46" alt="Supabase, PostgreSQL, Node.js, Cloudflare, Vercel" />
+<img src="assets/stack-delivery.svg" alt="Tooling and Delivery — GitHub Actions, ESLint, Homebrew, WinGet, GitHub, npm and Oxlint" width="100%" />
 
-**Desktop & Mobile**
-
-<img src="https://skillicons.dev/icons?i=rust,windows,apple,swift,powershell&theme=dark" height="46" alt="Rust, Windows, macOS, Swift, PowerShell" />
-
-Slint · Progressive Web Apps · Capacitor · Windows API
-
-**Development & Automation**
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,bash&theme=dark" height="46" alt="Git, GitHub, GitHub Actions, VS Code, Bash" />
-
-Claude Code · OpenAI Codex · GitHub Copilot · Cline · Kilo
-
-**Testing & Quality**
-
-Cargo test · Clippy · ESLint · Oxlint · Node.js test runner · CI/CD
+<sub>Also working with PWA, HTML/CSS, CI/CD, Cargo/Clippy, Cline, Kilo, Windows API and Google Drive API integrations.</sub>
 
 ---
 
