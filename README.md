@@ -59,13 +59,21 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 ### Tech Stack & Tools
 
-<img src="assets/stack-web.svg" alt="Web and Backend — TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, PostgreSQL, Cloudflare and Vercel" width="100%" />
+**Web & Backend**
 
-<img src="assets/stack-desktop.svg" alt="Desktop and Mobile — Rust, Slint, C sharp, .NET, Tauri, Swift, Capacitor, Windows and macOS" width="100%" />
+<img src="assets/stack-web.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, PostgreSQL, Cloudflare, Vercel" />
 
-<img src="assets/stack-ai.svg" alt="AI and Automation — Claude Code, Codex, GitHub Copilot, Git, Bash, PowerShell and VS Code" width="100%" />
+**Desktop & Mobile**
 
-<img src="assets/stack-delivery.svg" alt="Tooling and Delivery — GitHub Actions, ESLint, Homebrew, WinGet, GitHub, npm and Oxlint" width="100%" />
+<img src="assets/stack-desktop.svg" alt="Rust, Slint, C#, .NET, Tauri, Swift, Capacitor, Windows, macOS" />
+
+**AI & Automation**
+
+<img src="assets/stack-ai.svg" alt="Claude Code, Codex, GitHub Copilot, Git, Bash, PowerShell, VS Code" />
+
+**Tooling & Delivery**
+
+<img src="assets/stack-delivery.svg" alt="GitHub Actions, ESLint, Homebrew, WinGet, GitHub, npm, Oxlint" />
 
 <sub>Also working with PWA, HTML/CSS, CI/CD, Cargo/Clippy, Cline, Kilo, Windows API and Google Drive API integrations.</sub>
 
