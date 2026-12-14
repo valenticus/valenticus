@@ -73,9 +73,9 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 **Tooling & Delivery**
 
-<img src="assets/stack-delivery-v2.svg" alt="GitHub Actions, ESLint, Homebrew, GitHub and npm" />
+<img src="assets/stack-delivery-v3.svg" alt="GitHub Actions, ESLint, Homebrew, GitHub and npm" />
 
-<sub>Also working with WinGet, Oxlint, PWA, HTML/CSS, CI/CD, Cargo/Clippy, Cline, Kilo, Windows API and Google Drive API integrations.</sub>
+**Additional tools & integrations:** WinGet · Oxlint · Cargo / Clippy · Cline · Kilo · PWA · HTML/CSS · CI/CD · Windows API · Google Drive API
 
 ---
 
