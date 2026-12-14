@@ -61,7 +61,7 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 **Web & Backend**
 
-<img src="assets/stack-web-v3.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, PostgreSQL, Cloudflare, Vercel" />
+<img src="assets/stack-web-v4.svg" alt="TypeScript, JavaScript, React, Next.js, Vite, Node.js, Supabase, PostgreSQL, Cloudflare, Vercel" />
 
 **Desktop & Mobile**
 
@@ -73,9 +73,11 @@ Reusable agent policies, shared configuration, repository synchronization and sa
 
 **Tooling & Delivery**
 
-<img src="assets/stack-delivery-v3.svg" alt="GitHub Actions, ESLint, Homebrew, GitHub and npm" />
+<img src="assets/stack-delivery-v4.svg" alt="GitHub Actions, ESLint, Homebrew, GitHub and npm" />
 
-**Additional tools & integrations:** WinGet · Oxlint · Cargo / Clippy · Cline · Kilo · PWA · HTML/CSS · CI/CD · Windows API · Google Drive API
+**Additional tools & integrations**  
+WinGet · Oxlint · Cargo / Clippy · Cline · Kilo  
+PWA · HTML/CSS · CI/CD · Windows API · Google Drive API
 
 ---
 
