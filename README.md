@@ -25,13 +25,13 @@ A production **driver PWA and fleet-management CRM** for fuel tracking, operatio
 
 <a href="https://github.com/valenticus/agent-usage-monitor"><img src="assets/project-aum-compact.svg" alt="02 — Agent Usage Monitor: Windows and macOS app for Codex and Claude Code" width="100%" /></a>
 
-**Agent Usage Monitor (AUM)** is an open-source **Windows and macOS** app built with **Rust and Slint**. It keeps **Codex and Claude Code** 5-hour and weekly usage limits, remaining quota and reset countdowns visible from the Windows tray or macOS menu bar, with configurable alerts.
+**Agent Usage Monitor (AUM)** is an open-source **Windows and macOS** app built with **Rust and Slint**. It tracks **Codex and Claude Code** 5-hour and weekly usage limits, remaining quota and reset countdowns from the system tray or menu bar, with configurable alerts.
 
-Local-first, with **three Windows themes**, **light/dark macOS appearance**, and **four interface languages** (UA, EN, PL, RU). Available for **Windows 10+ (x64)** and **macOS 14+ (Intel and Apple Silicon)**.
+**New in v0.5.0:** built-in **one-click updates** for the GitHub Windows installer, portable ZIP and macOS DMG editions — with signed release verification, automatic restart and rollback on failure. Also includes improved Claude Code limit parsing, a refreshed Windows tray icon and five-tab Settings. **Microsoft Store and Homebrew installs keep their own update mechanisms.**
 
-**Latest GitHub release: v0.4.1** · Windows & macOS · MIT licensed
+**Latest GitHub release: v0.5.0** · Windows 10+ (x64) · macOS 14+ (Intel / Apple Silicon) · UA / EN / PL / RU · MIT licensed
 
-[Download v0.4.1 (Windows / macOS)](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.4.1) · [macOS Homebrew](https://github.com/valenticus/homebrew-tap) · [Microsoft Store (Windows)](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Source code](https://github.com/valenticus/agent-usage-monitor)
+[Download v0.5.0](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.5.0) · [What's new](https://github.com/valenticus/agent-usage-monitor/blob/main/docs/release-notes/v0.5.0.md) · [macOS Homebrew](https://github.com/valenticus/homebrew-tap) · [Microsoft Store (Windows)](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Source code](https://github.com/valenticus/agent-usage-monitor)
 
 ---
 
