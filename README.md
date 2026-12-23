@@ -17,43 +17,45 @@ I build practical software across web, mobile and desktop — from fleet-managem
 
 <a href="https://github.com/valenticus/wesco-driver-showcase"><img src="assets/project-wesco-compact.svg" alt="01 — Wesco Driver and Admin: web and mobile fleet operations" width="100%" /></a>
 
-A production **driver PWA and fleet-management CRM** for fuel tracking, operational analytics and reporting. An iOS companion app is in testing.
+**Wesco Driver & Admin** is an internal fleet-management platform in production use: a mobile-first **driver PWA** and a web **CRM** for fuel tracking, vehicle and driver management, trip analytics, anomaly detection and automated reports.
 
-[Explore project & screenshots](https://github.com/valenticus/wesco-driver-showcase) · *Showcase uses demo data; production source is private*
+The **iOS app** (Capacitor + native Swift plugins) is in real-device testing, adding **Face ID**, a **CMR document scanner** and direct, queued **Google Drive uploads**. An **Android app** is in development. Built with **React, TypeScript, Supabase/PostgreSQL and Cloudflare Workers**.
+
+[Explore the demo-data showcase & screenshots](https://github.com/valenticus/wesco-driver-showcase) · *Production source and business data are private*
 
 ---
 
 <a href="https://github.com/valenticus/agent-usage-monitor"><img src="assets/project-aum-compact.svg" alt="02 — Agent Usage Monitor: Windows and macOS app for Codex and Claude Code" width="100%" /></a>
 
-**Agent Usage Monitor (AUM)** is an open-source **Windows and macOS** app built with **Rust and Slint**. It tracks **Codex and Claude Code** 5-hour and weekly usage limits, remaining quota and reset countdowns from the system tray or menu bar, with configurable alerts.
+**Agent Usage Monitor (AUM)** is an open-source **Windows tray and macOS menu bar** app built with **Rust and Slint**. It shows **Codex and Claude Code** 5-hour and weekly quotas, reset countdowns and configurable alerts, with a local-first approach and four UI languages.
 
-**New in v0.5.0:** built-in **one-click updates** for the GitHub Windows installer, portable ZIP and macOS DMG editions — with signed release verification, automatic restart and rollback on failure. Also includes improved Claude Code limit parsing, a refreshed Windows tray icon and five-tab Settings. **Microsoft Store and Homebrew installs keep their own update mechanisms.**
+**Latest release: v0.5.2.** The v0.5 series introduced signed, one-click updates with automatic restart and rollback for supported GitHub distributions. **v0.5.2 fixes redirected GitHub downloads.** Users on **v0.5.0 or v0.5.1 must update manually once**; Microsoft Store and Homebrew remain managed by their own channels.
 
-**Latest GitHub release: v0.5.0** · Windows 10+ (x64) · macOS 14+ (Intel / Apple Silicon) · UA / EN / PL / RU · MIT licensed
-
-[Download v0.5.0](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.5.0) · [What's new](https://github.com/valenticus/agent-usage-monitor/blob/main/docs/release-notes/v0.5.0.md) · [macOS Homebrew](https://github.com/valenticus/homebrew-tap) · [Microsoft Store (Windows)](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Source code](https://github.com/valenticus/agent-usage-monitor)
+[Download v0.5.2 — Windows / macOS](https://github.com/valenticus/agent-usage-monitor/releases/tag/v0.5.2) · [Release notes](https://github.com/valenticus/agent-usage-monitor/blob/main/docs/release-notes/v0.5.2.md) · [Homebrew](https://github.com/valenticus/homebrew-tap) · [Microsoft Store](https://apps.microsoft.com/detail/9N20DHG8SSS1) · [Source code](https://github.com/valenticus/agent-usage-monitor)
 
 ---
 
-<a href="https://github.com/valenticus/nook"><img src="assets/project-nook-compact.svg" alt="03 — Nook: open-source Windows developer utility" width="100%" /></a>
+<a href="https://github.com/valenticus/nook"><img src="assets/project-nook-compact.svg" alt="03 — Nook Personal Edition: Windows desktop island for Claude Code and Codex" width="100%" /></a>
 
-**Nook Personal Edition** is my Windows fork of the open-source Nook project, built with **Rust, Tauri and TypeScript**. It brings Codex and Claude Code sessions, usage limits, requests and notifications into a compact desktop island.
+**Nook Personal Edition** is my independent **Windows fork** of the original Nook, using **Rust, Tauri and TypeScript**. It provides a compact desktop island for **Claude Code and Codex sessions, permission requests, notifications and 5-hour / 7-day usage limits**, with local, opt-in integrations.
 
-[Explore my fork](https://github.com/valenticus/nook) · [Original Nook by Zubair Bin Shaukat](https://github.com/zubairbinshaukat/nook)
+**Personal Edition v0.2.0** adds event-driven Codex quota refresh and context-aware provider switching. It is separate from the upstream project and preserves the original author's credit.
+
+[Personal Edition release](https://github.com/valenticus/nook/releases/tag/personal-v0.2.0) · [My fork](https://github.com/valenticus/nook) · [Original Nook](https://github.com/zubairbinshaukat/nook)
 
 ---
 
 <img src="assets/project-agent-kit-compact.svg" alt="04 — Agent Kit: private multi-agent workflow tooling" width="100%" />
 
-Reusable agent policies, shared configuration, repository synchronization and safer Git handoffs across Windows and macOS. *Private source.*
+**Agent Kit** is a **private, reusable development toolkit** for coordinating **Codex, Claude Code, Cline, Kilo and GitHub Copilot** across projects. It provides opt-in skills, shared policies, conflict-safe installation and updates, validation scripts and cross-platform workflows for Windows and macOS. *Source is private.*
 
 ---
 
 <a href="https://github.com/valenticus/UaSwitch"><img src="assets/project-uaswitch-compact.svg" alt="05 — UaSwitch: Ukrainian and English keyboard layout utility for Windows" width="100%" /></a>
 
-**UaSwitch** is an open-source, lightweight **Windows keyboard utility** built with **C# and .NET**. It automatically corrects Ukrainian/English layout mistakes, supports customizable text replacement and runs locally without an account.
+**UaSwitch** is an open-source, lightweight **Windows keyboard utility** built with **C# and .NET Framework**. It fixes Ukrainian/English layout mistakes, handles punctuation and text replacements, and runs offline. My work is maintained in a **fork** of the upstream project.
 
-[Explore UaSwitch & screenshots](https://github.com/valenticus/UaSwitch) · [Latest release](https://github.com/valenticus/UaSwitch/releases/latest)
+[Explore my fork & screenshots](https://github.com/valenticus/UaSwitch) · [Original UaSwitch project](https://github.com/uaswitch/UaSwitch)
 
 ---
 
